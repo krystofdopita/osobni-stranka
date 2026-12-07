@@ -255,6 +255,19 @@ footer {
   }
 }
 
+/* vynucene barvy (vysoky kontrast ve Windows): okraje a fokus systemovymi barvami */
 @media (forced-colors: active) {
-  /* TODO */
+  .card,
+  th,
+  td {
+    border: 0.125rem solid CanvasText;
+  }
+
+  a:focus-visible {
+    outline: 0.2rem solid Highlight;
+  }
+
+  .skip-link {
+    border: 0.125rem solid LinkText;
+  }
 }
