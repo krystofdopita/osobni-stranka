@@ -6,6 +6,8 @@
   --text: #222222;
   --odkaz: #0b57d0;
   --karta: #f3f5f8;
+  --karta-pruhledna: rgba(243, 245, 248, 0.75);
+  --prechod: #e3ebfa;
   --okraj: #6b7280;
 }
 
@@ -22,6 +24,9 @@ body {
   line-height: 1.6;
   color: var(--text);
   background-color: var(--pozadi);
+  /* jemny prechod na pozadi stranky */
+  background-image: linear-gradient(var(--pozadi), var(--prechod));
+  background-attachment: fixed;
 }
 
 h1 {
@@ -90,8 +95,10 @@ nav a {
   padding: 0.5rem 0;
 }
 
+/* karta je poloprusvitna a pozadi za ni je rozmazane */
 .card {
-  background-color: var(--karta);
+  background-color: var(--karta-pruhledna);
+  backdrop-filter: blur(0.5rem);
   border: 0.0625rem solid var(--okraj);
   border-radius: 0.5rem;
   padding: 1rem;
@@ -178,6 +185,8 @@ footer {
     --text: #e8e8e8;
     --odkaz: #8ab4f8;
     --karta: #1e1e1e;
+    --karta-pruhledna: rgba(30, 30, 30, 0.75);
+    --prechod: #1a2333;
     --okraj: #9ca3af;
   }
 }
@@ -201,8 +210,12 @@ footer {
   }
 }
 
+/* omezena pruhlednost: karta ma plnou barvu a nic se nerozmazava */
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card {
+    background-color: var(--karta);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
