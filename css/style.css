@@ -1,3 +1,110 @@
+/* barvy */
+:root {
+  --pozadi: #ffffff;
+  --text: #222222;
+  --odkaz: #0b57d0;
+  --karta: #f3f5f8;
+  --okraj: #6b7280;
+}
+
+body {
+  margin: 0;
+  padding: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--pozadi);
+}
+
+h1 {
+  font-size: 2rem;
+  margin: 0 0 0.5rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+a {
+  color: var(--odkaz);
+  /* dlouhy e-mail se zalomi a nepretece na mobilu */
+  overflow-wrap: anywhere;
+}
+
+/* obrazky nesmi byt sirsi nez stranka */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* zvyrazneni prvku pri ovladani klavesnici */
+a:focus-visible {
+  outline: 0.2rem solid var(--odkaz);
+  outline-offset: 0.2rem;
+}
+
+/* skip link je schovany, ukaze se az kdyz na nej prijdu tabulatorem */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -10rem;
+  padding: 0.5rem 1rem;
+  background-color: var(--pozadi);
+  color: var(--odkaz);
+  font-weight: bold;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.5rem 0;
+}
+
+.card {
+  background-color: var(--karta);
+  border: 0.0625rem solid var(--okraj);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+caption {
+  text-align: left;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+th,
+td {
+  border: 0.0625rem solid var(--okraj);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+footer {
+  margin-top: 2rem;
+}
+
 @media (min-width: 40em) {
   /* TODO */
 }
