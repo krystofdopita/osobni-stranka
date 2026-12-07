@@ -1,5 +1,7 @@
 /* barvy */
 :root {
+  /* prohlizec pak obarvi i posuvniky podle schematu */
+  color-scheme: light dark;
   --pozadi: #ffffff;
   --text: #222222;
   --odkaz: #0b57d0;
@@ -145,9 +147,14 @@ footer {
   }
 }
 
+/* tmavy rezim: zmenim jen promenne s barvami */
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --pozadi: #121212;
+    --text: #e8e8e8;
+    --odkaz: #8ab4f8;
+    --karta: #1e1e1e;
+    --okraj: #9ca3af;
   }
 }
 
