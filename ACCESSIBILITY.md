@@ -8,7 +8,7 @@ Cíl: WCAG 2.2, úroveň AA.
 | Nástroj | Před opravami | Po opravách |
 | --- | --- | --- |
 | Lighthouse (Accessibility) | 100 | 100 |
-| WAVE (Errors a Contrast Errors) | TODO | TODO |
+| WAVE (Errors a Contrast Errors) | Nespuštěno (WAVE jsem pustil až po opravách) | 0 Errors, 0 Contrast Errors; 2 Alerts „Possible heading“ u odkazů v kontaktu, nejde o nadpisy, ale o samostatné odkazy, proto je nechávám |
 | Validátor W3C (validator.w3.org) | 0 chyb, 0 varování | 0 chyb, 0 varování |
 | Test klávesnicí | Všechny odkazy jdou projít Tab i Shift+Tab, fokus je vidět, nikde neuvíznu, skip link funguje | Beze změny, vše v pořádku |
 
