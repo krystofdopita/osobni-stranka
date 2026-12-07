@@ -1,6 +1,12 @@
 # Osobní stránka
 
-Osobní webová stránka Kryštofa Dopity. Stránka se přizpůsobuje šířce okna i nastavení systému.
+Osobní webová stránka Kryštofa Dopity. Obsahuje krátké představení, tři projekty s obrázky, tabulku dovedností a kontakt.
+Stránka se přizpůsobuje šířce okna i nastavení systému (tmavý režim, vyšší kontrast, omezení pohybu a průhlednosti, vynucené barvy) a splňuje WCAG 2.2 na úrovni AA.
+
+Nasazená stránka: https://krystofdopita.github.io/osobni-stranka/
+
+Stránka se nasazuje automaticky přes GitHub Actions po každém pushi do větve `main`.
+Zpráva o přístupnosti je v souboru [ACCESSIBILITY.md](ACCESSIBILITY.md).
 
 ## Media rules
 
