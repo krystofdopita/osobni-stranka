@@ -10,3 +10,5 @@ Osobní webová stránka Kryštofa Dopity. Stránka se přizpůsobuje šířce o
 | `prefers-color-scheme: dark` | Když má uživatel v systému tmavý režim, změní se barvy v proměnných na tmavé pozadí a světlý text a přizpůsobí se i posuvníky, aby stránka v noci neoslňovala. |
 | `prefers-reduced-motion: reduce` | Vypne animaci karet, přechod barvy odkazů a plynulé rolování, protože pohyb může lidem s poruchou rovnováhy dělat zle. Žádná informace se nepředává jen pohybem. |
 | `prefers-reduced-transparency: reduce` | Poloprůhledné pozadí karet s rozmazáním se nahradí plnou barvou, protože průhlednost zhoršuje čitelnost textu. |
+| `prefers-contrast: more` | Text je černý na bílé s kontrastem AAA, okraje jsou silnější, odkazy podtržené a zmizí přechod na pozadí, aby text dobře přečetli i slabozrací. |
+| `prefers-color-scheme: dark` and `prefers-contrast: more` | Kombinace obou nastavení: bílý text na černém pozadí s kontrastem AAA, aby vyšší kontrast nepřepnul tmavou stránku na bílou. |
