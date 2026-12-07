@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO (tmavý režim): po přidání tmavého schématu změňte content na "light dark" -->
   <meta name="color-scheme" content="light">
-  <title>TODO: Jméno Příjmení – osobní stránka</title>
+  <title>Kryštof Dopita – osobní stránka</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#obsah">Přejít na obsah</a>
 
   <header class="site-header">
-    <h1>TODO: Jméno Příjmení</h1>
-    <p>TODO: jedna věta o vás.</p>
+    <h1>Kryštof Dopita</h1>
+    <p>Jsem student IT a baví mě dělat webové stránky.</p>
     <nav aria-label="Hlavní navigace">
       <ul>
         <li><a href="#o-mne">O mně</a></li>
@@ -28,25 +28,39 @@
 
     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
-      <!-- TODO: vložte fotku nebo obrázek do složky img/, odkomentujte řádek níže
-           a vyplňte výstižný alt (u čistě dekorativního obrázku alt prázdný):
-      -->
-      <p>TODO: pár vět o vás.</p>
+      <p>Ahoj, jmenuji se Kryštof. Studuji na střední škole obor zaměřený na informační technologie.</p>
+      <p>Ve škole se učím HTML, CSS a práci s Gitem. Nejvíc mě baví, když z prázdného souboru vznikne hotová stránka, kterou si můžu otevřít v prohlížeči.</p>
+      <p>Chci se naučit dělat stránky, které jdou dobře používat na mobilu i na počítači a které zvládnou i lidé se znevýhodněním.</p>
     </section>
 
     <section id="projekty" aria-labelledby="projekty-nadpis">
       <h2 id="projekty-nadpis">Projekty</h2>
-      <!-- TODO: alespoň tři položky, každá s obrázkem. Zkopírujte celý prvek article a upravte ho. -->
+
       <article class="card">
-        <h3>TODO: název projektu</h3>
-        <p>TODO: stručný popis projektu.</p>
+        <h3>Escape from the Island</h3>
+        <img src="img/escape-from-the-island.jpg" alt="Pixelový obrázek ostrova při západu slunce: vila na útesu, molo, motorový člun na moři a strážní věž." width="768" height="512">
+        <p>2D hra v Javě (Swing). Hráč prochází místnosti na soukromém ostrově, sbírá klíče, odemyká budovy, vyhýbá se pastím a strážím a snaží se utéct. Hra má inventář, kolize a pohyb kamery.</p>
+        <p><a href="https://github.com/krystofdopita/EFN">Zdrojový kód hry Escape from the Island na GitHubu</a></p>
+      </article>
+
+      <article class="card">
+        <h3>LETHE</h3>
+        <img src="img/lethe-mapa.jpg" alt="Mapa světa hry: Královský hrad, vstup do Černého lesa, v lese Vesnice starého vesničana a Dům obchodníka, dál Opuštěná kaple a nakonec Pevnost princezny." width="512" height="768">
+        <p>Textová adventura v Javě, která běží v konzoli. Hráč chodí mezi lokacemi, sbírá předměty, bojuje s nepřáteli a bossy a jeho rozhodnutí mění příběh.</p>
+        <p><a href="https://github.com/krystofdopita/merrychrystlerproject">Zdrojový kód hry LETHE na GitHubu</a></p>
+      </article>
+
+      <article class="card">
+        <h3>CSS mini-framework</h3>
+        <img src="img/mini-framework.svg" alt="Náčrt rozložení stránky z modrých obdélníků: hlavička přes celou šířku, pod ní úzký a široký sloupec a dole čtyři stejné sloupce." width="600" height="400">
+        <p>Malý vlastní CSS framework napsaný v Sass a Less. Obsahuje dvanáctisloupcový grid, pomocné třídy, barevná upozornění a tlačítka.</p>
       </article>
     </section>
 
     <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
       <h2 id="dovednosti-nadpis">Dovednosti</h2>
       <table>
-        <caption>TODO: popisek tabulky</caption>
+        <caption>Co umím a jak dobře</caption>
         <thead>
           <tr>
             <th scope="col">Dovednost</th>
@@ -55,8 +69,28 @@
         </thead>
         <tbody>
           <tr>
-            <th scope="row">TODO: dovednost</th>
-            <td>TODO: úroveň</td>
+            <th scope="row">HTML</th>
+            <td>Pokročilý</td>
+          </tr>
+          <tr>
+            <th scope="row">CSS</th>
+            <td>Mírně pokročilý</td>
+          </tr>
+          <tr>
+            <th scope="row">Java</th>
+            <td>Mírně pokročilý</td>
+          </tr>
+          <tr>
+            <th scope="row">Sass a Less</th>
+            <td>Začátečník</td>
+          </tr>
+          <tr>
+            <th scope="row">Git a GitHub</th>
+            <td>Začátečník</td>
+          </tr>
+          <tr>
+            <th scope="row">Přístupnost webu (WCAG)</th>
+            <td>Začátečník</td>
           </tr>
         </tbody>
       </table>
@@ -65,15 +99,15 @@
     <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
       <h2 id="kontakt-nadpis">Kontakt</h2>
       <address>
-        <!-- TODO: e-mail jako odkaz (mailto:), případně město nebo odkaz na profil -->
-        <p>E-mail: <a href="mailto:TODO">TODO</a></p>
+        <p>E-mail: <a href="mailto:krystofkolumbus99@gmail.com">krystofkolumbus99@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/krystofdopita">github.com/krystofdopita</a></p>
       </address>
     </section>
 
   </main>
 
   <footer>
-    <p>© TODO: rok a jméno</p>
+    <p>© 2026 Kryštof Dopita</p>
   </footer>
 </body>
 </html>
