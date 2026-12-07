@@ -9,6 +9,11 @@
   --okraj: #6b7280;
 }
 
+/* plynule rolovani po kliknuti na odkaz v menu */
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
   padding: 1rem;
@@ -36,6 +41,12 @@ a {
   color: var(--odkaz);
   /* dlouhy e-mail se zalomi a nepretece na mobilu */
   overflow-wrap: anywhere;
+  transition: background-color 0.3s;
+}
+
+/* pri najeti mysi se odkaz podbarvi */
+a:hover {
+  background-color: var(--karta);
 }
 
 /* obrazky nesmi byt sirsi nez stranka */
@@ -85,6 +96,19 @@ nav a {
   border-radius: 0.5rem;
   padding: 1rem;
   margin-bottom: 1rem;
+  /* karty se pri nacteni stranky postupne objevi */
+  animation: objeveni 0.6s ease-out;
+}
+
+@keyframes objeveni {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 table {
@@ -162,8 +186,19 @@ footer {
   /* TODO */
 }
 
+/* omezeny pohyb: zadne animace, prechody ani plynule rolovani */
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  html {
+    scroll-behavior: auto;
+  }
+
+  .card {
+    animation: none;
+  }
+
+  a {
+    transition: none;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
