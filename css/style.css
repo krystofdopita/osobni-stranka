@@ -135,6 +135,13 @@ td {
   text-align: left;
 }
 
+/* odkazy v kontaktu musi mit aspon 24 px na vysku, aby se na ne dalo trefit */
+address a {
+  display: inline-block;
+  min-height: 1.5rem;
+  padding: 0.25rem 0;
+}
+
 footer {
   margin-top: 2rem;
 }
