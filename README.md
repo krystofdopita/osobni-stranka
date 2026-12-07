@@ -12,3 +12,4 @@ Osobní webová stránka Kryštofa Dopity. Stránka se přizpůsobuje šířce o
 | `prefers-reduced-transparency: reduce` | Poloprůhledné pozadí karet s rozmazáním se nahradí plnou barvou, protože průhlednost zhoršuje čitelnost textu. |
 | `prefers-contrast: more` | Text je černý na bílé s kontrastem AAA, okraje jsou silnější, odkazy podtržené a zmizí přechod na pozadí, aby text dobře přečetli i slabozrací. |
 | `prefers-color-scheme: dark` and `prefers-contrast: more` | Kombinace obou nastavení: bílý text na černém pozadí s kontrastem AAA, aby vyšší kontrast nepřepnul tmavou stránku na bílou. |
+| `forced-colors: active` | Při vysokém kontrastu ve Windows mají karty, tabulka, skip link a fokus okraje v systémových barvách, protože stíny a vlastní barvy v tomto režimu zmizí. |
