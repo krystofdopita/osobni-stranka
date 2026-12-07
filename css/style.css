@@ -191,8 +191,45 @@ footer {
   }
 }
 
+/* vyssi kontrast: cerny text na bile, silnejsi okraje, podtrzene odkazy */
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --pozadi: #ffffff;
+    --text: #000000;
+    --odkaz: #0033a0;
+    --karta: #ffffff;
+    --okraj: #000000;
+  }
+
+  body {
+    background-image: none;
+  }
+
+  .card {
+    background-color: var(--karta);
+    backdrop-filter: none;
+    border-width: 0.125rem;
+  }
+
+  th,
+  td {
+    border-width: 0.125rem;
+  }
+
+  a {
+    text-decoration: underline;
+  }
+}
+
+/* kombinace: tmavy rezim a zaroven vyssi kontrast */
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --pozadi: #000000;
+    --text: #ffffff;
+    --odkaz: #b3d1ff;
+    --karta: #000000;
+    --okraj: #ffffff;
+  }
 }
 
 /* omezeny pohyb: zadne animace, prechody ani plynule rolovani */
